@@ -46,7 +46,7 @@
     "antd": "^6.5.3",
     "antd-zod": "^8.0.0",
     "clsx": "^2.1.1",
-    "cron-parser": "^5.7.0",
+    "cron-parser": "^5.10.1",
     "dayjs": "^1.11.21",
     "file-saver": "^2.0.5",
     "i18next": "^26.3.6",
